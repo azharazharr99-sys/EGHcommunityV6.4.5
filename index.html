@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta property="og:title" content="Edu Geo History Community V6.45"><meta property="og:description" content="Edu Geo History Community (EGH): komunitas sejarah, geografi, dan edukasi. Pendaftaran anggota lewat WhatsApp."><link rel="icon" href="egh-favicon.png" type="image/png"><link rel="apple-touch-icon" href="egh-emblem.png"><meta property="og:image" content="egh-logo-full.jpg">
+  <meta name="theme-color" content="#120d08">
+  <meta name="description" content="Edu Geo History Community (EGH): komunitas sejarah, geografi, dan edukasi.">
+  <title>Edu Geo History Community V6.45</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="v545.css">
+  <script defer src="script.js"></script>
+  <script defer src="v545.js"></script>
+</head>
+<body>
+  <div id="loader"><div><i></i>MEMBUKA ARSIP SEJARAH…</div></div><div id="scrollBar"></div><canvas id="space" aria-hidden="true"></canvas><button id="toTop" aria-label="Kembali ke atas">↑</button>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="Edu Geo History Community beranda">
+        <span class="brand-mark"><img src="egh-logo.png" alt="EGH" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="brand-fallback">E</span></span>
+        <span><b>『EGH』</b><small>EDU GEO HISTORY</small></span>
+      </a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="nav-menu">
+        <button class="nav-link active" data-page="overview"><span>◫</span> Overview</button>
+        <button class="nav-link" data-page="solar"><span>✧</span> Linimasa &amp; Atlas</button>
+        <button class="nav-link" data-page="members"><span>♧</span> Anggota</button>
+        <button class="nav-link" data-page="announcements"><span>◉</span> Pengumuman</button>
+        <button class="nav-link" data-page="owner"><span>✦</span> Tentang Owner</button>
+        
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="connection"><i id="connectionDot"></i><span id="connectionText">Pendaftaran via WhatsApp</span></div>
+        <button class="profile-mini" id="profileButton">
+          <span class="avatar" id="sideAvatar">G</span><span class="profile-copy"><b id="sideName">Guest</b><small id="sideRole">Belum login</small></span><span class="more">•••</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="icon-button menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+        <div class="breadcrumb">Workspace <span>/</span> <b id="breadcrumbPage">Overview</b></div>
+        <div class="top-actions">
+          <span class="live-indicator"><i></i> LIVE</span>
+          <button class="icon-button" id="themeButton" title="Ganti tema" aria-label="Ganti tema">◐</button>
+          <button class="icon-button sound-toggle" id="soundButton" title="Matikan suara" aria-label="Matikan suara">♫</button>
+          <button class="login-button" id="authButton">Daftar <span>↗</span></button>
+        </div>
+      </header>
+
+      <section class="page active" id="page-overview">
+        <div class="welcome-row">
+          <div><div class="eyebrow"><span class="eyebrow-line"></span> EGH NETWORK</div><h1 id="welcomeTitle">Membangun koneksi,<br><em>menciptakan dampak.</em></h1><p id="welcomeDescription">Ruang kolaborasi untuk bertumbuh, berbagi gagasan, dan menciptakan karya.</p></div>
+          <div class="date-chip"><span>◷</span><span id="currentDate">Memuat tanggal...</span></div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-orb orb-a"></div><div class="hero-orb orb-b"></div><div class="hero-grid"></div>
+          <div class="hero-content"><span class="hero-tag">✦ COMMUNITY SPACE</span><h2>Ideas grow<br>better <span>together.</span></h2><p>Terhubung dengan orang-orang yang punya semangat untuk belajar, berkolaborasi, dan berkembang.</p><button class="primary-button" id="joinButton">Gabung komunitas <span>↗</span></button></div>
+          <div class="hero-decoration"><div class="orbit orbit-1"></div><div class="orbit orbit-2"></div><div class="orbit-core">EGH<span>✦</span></div><div class="orbit-dot"></div></div>
+          <div class="hero-bottom"><span>EST. 2026</span><span>CONNECT · CREATE · GROW</span></div>
+        </div>
+
+        <div class="section-heading"><div><span class="eyebrow">COMMUNITY INSIGHT</span><h2>Ringkasan komunitas</h2></div><span class="updated-label"><i></i> Data langsung</span></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>Total anggota</span><span class="stat-icon violet">♧</span></div><strong class="stat-number" id="totalMembers">—</strong><small>Terdaftar di komunitas</small><div class="stat-line"><span style="width:78%"></span></div></article>
+          <article class="stat-card"><div class="stat-top"><span>Anggota aktif</span><span class="stat-icon cyan">✧</span></div><strong class="stat-number" id="activeMembers">—</strong><small>Status keanggotaan aktif</small><div class="stat-line cyan-line"><span style="width:62%"></span></div></article>
+          <article class="stat-card"><div class="stat-top"><span>Menunggu</span><span class="stat-icon amber">◷</span></div><strong class="stat-number" id="pendingMembers">—</strong><small>Menunggu persetujuan admin</small><div class="stat-line amber-line"><span style="width:34%"></span></div></article>
+          <article class="stat-card"><div class="stat-top"><span>Pengumuman</span><span class="stat-icon pink">◉</span></div><strong class="stat-number" id="announcementCount">—</strong><small>Informasi komunitas</small><div class="stat-line pink-line"><span style="width:52%"></span></div></article>
+        </div>
+
+        <div class="content-grid">
+          <section class="panel announcement-panel"><div class="panel-heading"><div><span class="eyebrow">LATEST UPDATE</span><h3>Pengumuman terbaru</h3></div><button class="text-button" data-goto="announcements">Lihat semua ↗</button></div><div id="latestAnnouncements" class="announcement-list"><div class="skeleton"></div><div class="skeleton"></div></div></section>
+          <section class="panel about-panel"><span class="eyebrow">ABOUT EGH</span><h3 id="aboutTitle">Satu ruang, banyak kemungkinan.</h3><p id="aboutText">Edu Geo History Community menjadi tempat bertukar ide, membangun relasi, dan mengembangkan proyek bersama.</p><div class="about-id"><span>Owner: <b>@geomap.indo</b></span><span>Akun resmi: <b>@edugeohistory1</b></span><span>History, Geography &amp; Education Community</span></div><div class="about-footer"><span class="about-symbol">✳</span><span>BUILT TO CONNECT</span></div></section>
+        </div>
+        <section class="owner-preview panel reveal-target" aria-labelledby="ownerPreviewTitle">
+          <div class="owner-preview-glow"></div><div class="owner-avatar" aria-hidden="true"><img src="egh-emblem.png" alt=""><i>✦</i></div>
+          <div class="owner-preview-copy"><span class="eyebrow">THE PERSON BEHIND EGH</span><h3 id="ownerPreviewTitle">Kenali Founder & Owner</h3><p>Visi, peran, dan cerita singkat di balik Edu Geo History Community.</p></div>
+          <button class="glass-button" data-goto="owner">Lihat biografi <span>↗</span></button>
+        </section>
+        <footer>© 2026 Edu Geo History Community · 『EGH』<span>Owner: @geomap.indo · Akun resmi: <a href="https://www.tiktok.com/@edugeohistory1" target="_blank" rel="noopener noreferrer">@edugeohistory1</a> · WhatsApp <a href="https://wa.me/6285600599514" target="_blank" rel="noopener noreferrer">0856-0059-9514</a></span></footer>
+      </section>
+
+      <section class="page" id="page-solar">
+        <div class="page-heading solar-heading"><div><span class="eyebrow">LINIMASA &amp; ATLAS</span><h1>Jejak Sejarah &amp; Peta Dunia</h1><p>Telusuri peristiwa penting dan fakta geografi yang membentuk Nusantara dan dunia.</p></div><span class="admin-pill">✦ HISTORY · GEOGRAPHY</span></div>
+        <section class="panel hist-panel"><div class="solar-topline"><div><span class="eyebrow">LINIMASA</span><h2>Peristiwa yang mengubah arah zaman</h2></div></div><div class="timeline"><details open><summary><i>1293</i><b>Majapahit berdiri</b></summary><p>Raden Wijaya mendirikan Majapahit di Jawa Timur, kelak menjadi salah satu kekuatan maritim terbesar di Nusantara.</p></details><details><summary><i>1453</i><b>Konstantinopel jatuh</b></summary><p>Kesultanan Utsmaniyah merebut Konstantinopel, mengakhiri Kekaisaran Bizantium dan mengubah jalur dagang Eropa–Asia.</p></details><details><summary><i>1511</i><b>Portugis merebut Malaka</b></summary><p>Awal kehadiran kolonial Eropa di Asia Tenggara dan jalur rempah di Selat Malaka.</p></details><details><summary><i>1602</i><b>VOC didirikan</b></summary><p>Kongsi dagang Belanda dengan hak monopoli di Asia, cikal bakal penjajahan di Hindia Belanda.</p></details><details><summary><i>1815</i><b>Letusan Gunung Tambora</b></summary><p>Letusan di Sumbawa ini termasuk yang terdahsyat dalam sejarah tercatat dan memengaruhi iklim dunia.</p></details><details><summary><i>1928</i><b>Sumpah Pemuda</b></summary><p>Pemuda dari berbagai daerah berikrar satu tanah air, satu bangsa, dan satu bahasa persatuan.</p></details><details><summary><i>1945</i><b>Proklamasi Kemerdekaan</b></summary><p>Soekarno dan Hatta membacakan proklamasi pada 17 Agustus 1945 di Jakarta.</p></details><details><summary><i>1955</i><b>Konferensi Asia-Afrika</b></summary><p>Digelar di Bandung, mempertemukan negara-negara Asia dan Afrika yang baru merdeka.</p></details></div></section>
+        <section class="panel hist-panel"><div class="solar-topline"><div><span class="eyebrow">ATLAS</span><h2>Fakta geografi pilihan</h2></div></div><div class="atlas"><article><b>Garis Khatulistiwa</b><p>Indonesia dilalui garis khatulistiwa sehingga beriklim tropis.</p></article><article><b>Cincin Api Pasifik</b><p>Rangkaian gunung api dan zona gempa yang melingkari Samudra Pasifik, termasuk sebagian besar Indonesia.</p></article><article><b>Selat Malaka</b><p>Jalur pelayaran tersibuk dunia dan penghubung dagang kuno India, Tiongkok, dan Nusantara.</p></article><article><b>Negara Kepulauan</b><p>Indonesia memiliki lebih dari 17.000 pulau, dari Sabang sampai Merauke.</p></article></div></section>
+        <div hidden aria-hidden="true"><section class="solar-panel panel">
+          <div class="solar-topline"><div><span class="eyebrow">LIVE ORBIT SIMULATION</span><h2>Sistem Tata Surya</h2></div><span class="simulation-status"><i></i> SIMULASI AKTIF</span></div>
+          <div class="solar-stage-wrap">
+            <div class="solar-stage" id="solarStage" aria-label="Simulasi tata surya dengan Matahari dan delapan planet">
+              <div class="solar-system" id="solarSystem">
+                <div class="sun-glow"></div><div class="sun-core" title="Matahari"><span>☼</span></div>
+                <div class="orbit-track orbit-mercury"><span class="planet mercury" title="Merkurius"></span></div>
+                <div class="orbit-track orbit-venus"><span class="planet venus" title="Venus"></span></div>
+                <div class="orbit-track orbit-earth"><span class="planet earth" title="Bumi"><i></i></span></div>
+                <div class="orbit-track orbit-mars"><span class="planet mars" title="Mars"></span></div>
+                <div class="orbit-track orbit-jupiter"><span class="planet jupiter" title="Jupiter"><i></i></span></div>
+                <div class="orbit-track orbit-saturn"><span class="planet saturn" title="Saturnus"><i></i></span></div>
+                <div class="orbit-track orbit-uranus"><span class="planet uranus" title="Uranus"></span></div>
+                <div class="orbit-track orbit-neptune"><span class="planet neptune" title="Neptunus"></span></div>
+              </div>
+              <div class="stage-corner stage-corner-tl">SOL / 001<br><small>HELIOCENTRIC VIEW</small></div><div class="stage-corner stage-corner-br">EGH OBSERVATORY<br><small>NOT TO SCALE</small></div>
+            </div>
+          </div>
+          <div class="solar-controls">
+            <button class="control-button" id="orbitPauseButton" type="button"><span>Ⅱ</span> Jeda orbit</button>
+            <label class="range-control"><span>Zoom <b id="zoomValue">100%</b></span><input id="solarZoom" type="range" min="65" max="135" value="100" step="1"></label>
+            <label class="range-control"><span>Kecepatan orbit <b id="speedValue">1.0×</b></span><input id="orbitSpeed" type="range" min="0.2" max="3" value="1" step="0.1"></label>
+            <button class="control-button reset-control" id="solarResetButton" type="button">↺ Reset</button>
+          </div>
+          <div class="planet-legend">
+            <span><i class="legend-dot mercury-dot"></i>Merkurius</span><span><i class="legend-dot venus-dot"></i>Venus</span><span><i class="legend-dot earth-dot"></i>Bumi</span><span><i class="legend-dot mars-dot"></i>Mars</span><span><i class="legend-dot jupiter-dot"></i>Jupiter</span><span><i class="legend-dot saturn-dot"></i>Saturnus</span><span><i class="legend-dot uranus-dot"></i>Uranus</span><span><i class="legend-dot neptune-dot"></i>Neptunus</span>
+          </div>
+          <p class="solar-note">Visualisasi edukatif dengan jarak dan ukuran yang disederhanakan, bukan skala astronomi sebenarnya.</p>
+        </section></div>
+        <section class="spotify-panel panel">
+          <div class="spotify-copy"><span class="eyebrow">SOUNDTRACK SEJARAH</span><h2>Musik untuk menemani perjalanan waktu.</h2><p>Putar playlist Spotify langsung dari halaman ini. Kontrol pemutaran tetap ditangani oleh pemutar resmi Spotify.</p></div>
+          <form class="spotify-config" id="spotifyForm"><label for="spotifyPlaylistUrl">URL playlist Spotify</label><div class="spotify-input-row"><input id="spotifyPlaylistUrl" type="url" placeholder="https://open.spotify.com/playlist/..." autocomplete="url"><button class="primary-button" type="submit">Muat playlist ↗</button></div><small>Tempel tautan playlist publik. Tidak ada autoplay; login atau Premium mungkin diperlukan untuk fitur tertentu.</small></form>
+          <div class="spotify-embed-wrap" id="spotifyEmbedWrap"><div class="spotify-empty"><span>♫</span><b>Spotify belum dihubungkan</b><small>Masukkan URL playlist untuk menampilkan pemutar resmi Spotify.</small></div></div>
+        </section>
+      </section>
+
+      <section class="page" id="page-members">
+        <div class="page-heading"><div><span class="eyebrow">OUR NETWORK</span><h1>Anggota komunitas</h1><p>Kenali orang-orang di balik Edu Geo History Community.</p></div><button class="primary-button" id="memberJoinButton">+ Gabung komunitas</button></div>
+        <div class="toolbar"><div class="search-box"><span>⌕</span><input id="memberSearch" placeholder="Cari nama atau kota..."></div><select id="memberFilter"><option value="all">Semua status</option><option value="active">Aktif</option><option value="pending">Pending</option></select></div>
+        <div id="membersGrid" class="members-grid"><div class="empty-state">Memuat anggota...</div></div>
+      </section>
+
+      <section class="page" id="page-announcements">
+        <div class="page-heading"><div><span class="eyebrow">COMMUNITY BULLETIN</span><h1>Pengumuman</h1><p>Informasi dan kabar terbaru dari komunitas.</p></div><button class="primary-button admin-only hidden" id="newAnnouncementButton">+ Buat pengumuman</button></div>
+        <div id="announcementFeed" class="announcement-feed"><div class="empty-state">Memuat pengumuman...</div></div>
+      </section>
+
+      <section class="page" id="page-owner">
+        <div class="page-heading"><div><span class="eyebrow">PEOPLE BEHIND THE NETWORK</span><h1>Founder & Owner</h1><p>Mengenal sosok di balik terbentuknya Edu Geo History Community.</p></div><span class="admin-pill">✦ COMMUNITY FOUNDER</span></div>
+        <section class="owner-profile panel"><div class="owner-profile-art"><div class="owner-orbit owner-orbit-one"></div><div class="owner-orbit owner-orbit-two"></div><div class="owner-avatar owner-avatar-large"><span>EGH</span><i>✦</i></div><div class="owner-art-caption">CONNECT · CREATE · GROW</div></div>
+          <div class="owner-profile-content"><span class="eyebrow">FOUNDER & OWNER</span><h2>Owner Edu Geo History Community</h2><p class="owner-handle">@geomap.indo</p>
+            <p class="owner-bio">Owner Edu Geo History Community, pengelola ruang kolaborasi yang dibangun untuk mempertemukan orang-orang dengan minat, gagasan, dan semangat berkembang. Melalui EGH, fokus utamanya adalah membuka ruang untuk saling terhubung, berbagi pengetahuan, dan mengembangkan karya bersama.</p>
+            <div class="owner-facts"><div><span>Peran</span><b>Founder & Owner</b></div><div><span>Komunitas</span><b>Edu Geo History Community</b></div><div><span>Fokus</span><b>Kolaborasi & pengembangan</b></div></div>
+            <a class="owner-social" href="https://www.tiktok.com/@geomap.indo" target="_blank" rel="noopener noreferrer"><span class="social-icon">♪</span><span><small>OWNER · IKUTI DI TIKTOK</small><b>@geomap.indo</b></span><span class="social-arrow">↗</span></a>
+          </div></section>
+        <section class="owner-vision panel"><span class="eyebrow">THE VISION</span><h2>Membangun ruang yang membuat ide bisa berkembang.</h2><p>Edu Geo History Community hadir dengan semangat Connect, Create, Grow: membangun koneksi yang bermakna, mendorong proses kreatif, dan tumbuh melalui kolaborasi.</p></section>
+      </section>
+
+      <section class="page" id="page-admin">
+        <div class="page-heading"><div><span class="eyebrow">CONTROL CENTER</span><h1>Admin panel</h1><p>Kelola informasi yang tampil di seluruh dashboard.</p></div><span class="admin-pill">◆ ADMIN · OWNER @geomap.indo</span></div>
+        <div class="admin-layout">
+          <section class="panel admin-panel"><div class="panel-heading"><div><span class="eyebrow">DASHBOARD CONTENT</span><h3>Informasi komunitas</h3></div></div>
+            <form id="settingsForm" class="form-stack">
+              <label>Judul sambutan<input name="welcome_title" maxlength="100" required></label>
+              <label>Deskripsi sambutan<textarea name="welcome_description" rows="3" maxlength="250"></textarea></label>
+              <label>Judul bagian tentang<textarea name="about_title" rows="2" maxlength="120"></textarea></label>
+              <label>Deskripsi tentang<textarea name="about_text" rows="4" maxlength="500"></textarea></label>
+              <button class="primary-button" type="submit">Simpan perubahan <span>↗</span></button>
+            </form>
+          </section>
+          <section class="panel admin-panel"><div class="panel-heading"><div><span class="eyebrow">MEMBERSHIP</span><h3>Permintaan anggota</h3></div><span class="count-chip" id="pendingAdminCount">0</span></div><div id="pendingList" class="pending-list"><div class="empty-state">Memuat permintaan...</div></div></section>
+        </div>
+        <section class="panel admin-panel announcement-admin"><div class="panel-heading"><div><span class="eyebrow">PUBLISHING</span><h3>Kelola pengumuman</h3></div><button class="text-button" id="adminNewAnnouncement">+ Tambah</button></div><div id="adminAnnouncementList"></div></section>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="authModal" aria-hidden="true"><div class="modal"><button class="modal-close" data-close="authModal">×</button><span class="eyebrow">EGH MEMBERSHIP</span><h2 id="authTitle">Mulai terhubung.</h2><p id="authSubtitle">Isi formulir singkat. Data pendaftaran akan dikirim langsung ke WhatsApp pengelola EGH.</p><form id="authForm" class="form-stack"><label>Nama lengkap<input name="full_name" maxlength="70" autocomplete="name" placeholder="Nama lengkap" required></label><label>Kota / daerah<input name="city" maxlength="70" placeholder="Contoh: Salatiga" required></label><label>Minat / alasan bergabung <small>(opsional)</small><textarea name="interest" rows="3" maxlength="500" placeholder="Ceritakan minat atau alasan ingin bergabung..."></textarea></label><button class="primary-button full-button" type="submit">Lanjutkan ke WhatsApp <span>↗</span></button><div class="form-message" id="authMessage"></div><small>Website tidak membuat akun atau menyimpan data anggota. Pengiriman diselesaikan melalui WhatsApp.</small></form></div></div>
+
+  <div class="modal-backdrop" id="announcementModal" aria-hidden="true"><div class="modal"><button class="modal-close" data-close="announcementModal">×</button><span class="eyebrow">COMMUNITY BULLETIN</span><h2>Buat pengumuman.</h2><p>Informasi yang jelas menghemat banyak kebingungan manusia.</p><form id="announcementForm" class="form-stack"><label>Judul<input name="title" required maxlength="120"></label><label>Kategori<select name="category"><option>Informasi</option><option>Kegiatan</option><option>Pembaruan</option><option>Penting</option></select></label><label>Isi pengumuman<textarea name="body" rows="5" required maxlength="3000"></textarea></label><button class="primary-button full-button" type="submit">Publikasikan <span>↗</span></button><div class="form-message" id="announcementMessage"></div></form></div></div>
+
+  <div class="toast-container" id="toastContainer"></div>
+</body>
+</html>
